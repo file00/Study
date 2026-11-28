@@ -1,8 +1,7 @@
 // Address in C 
 #include <stdio.h>
 
-int main()
-{
+int main() {
   int var = 5;
   printf("var: %d\n", var);
 
