@@ -1,9 +1,7 @@
 // Changing Value Pointed by Pointers 2
-
 #include <stdio.h>
 
-int main()
-{
+int main() {
     int* pc, c, d;
     c = 5;
     d = -15;
