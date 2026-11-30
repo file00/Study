@@ -1,8 +1,7 @@
 // Working of Pointers 
-
 #include <stdio.h>
-int main()
-{
+
+int main() {
    int* pc, c;
    
    c = 22;
@@ -20,5 +19,6 @@ int main()
    *pc = 2;
    printf("Address of c: %p\n", &c);
    printf("Value of c: %d\n\n", c); // 2
+
    return 0;
 }
