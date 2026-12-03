@@ -1,8 +1,7 @@
 // Pointers and Arrays 
-
 #include <stdio.h>
-int main() {
 
+int main() {
   int i, x[6], sum = 0;
 
   printf("Enter 6 numbers: ");
