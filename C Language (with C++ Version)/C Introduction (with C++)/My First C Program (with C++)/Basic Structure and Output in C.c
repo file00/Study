@@ -1,7 +1,4 @@
-/*
- * Title: Basic Structure and Output in C
- * Standard: C99 / C11
- */
+// [Title] Basic Structure and Output in C
 
 #include <stdio.h>
 
