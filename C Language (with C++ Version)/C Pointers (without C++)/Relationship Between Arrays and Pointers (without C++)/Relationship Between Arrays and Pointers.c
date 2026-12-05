@@ -1,6 +1,6 @@
 // Relationship Between Arrays and Pointers 
-
 #include <stdio.h>
+
 int main() {
    int x[4];
    int i;
