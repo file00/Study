@@ -1,28 +1,21 @@
-// [Title] String Input and Output Using fgets
+/*
+ * Title: String Input and Output Using fgets
+ * Description: Demonstrates safe string input handling and newline retention.
+ */
 #include <stdio.h>
 
-int main() {    
-    // Allocate a character array. Holds up to 49 characters plus the null terminator ('\0').
-    char greeting[50];
+int main(void) {
+    char greeting[50]; // Max 49 chars + null terminator ('\0')
 
-    // Simple prompt for input (frequently omitted or simplified in exam contexts).
     printf("Input: ");
 
     /*
-     * [Key Exam Points for fgets]
-     * 1. greeting         -> Destination buffer array where the string is stored.
-     * 2. sizeof(greeting) -> Maximum number of characters to read (including '\0'), 
-     *                        preventing buffer overflow.
-     * 3. stdin            -> Standard input stream (keyboard).
-     * 
-     * *Crucial Note (Common Exam Trap): 
-     * - Unlike scanf, fgets retains the newline character ('\n') in the buffer 
-     *   if there is sufficient space, immediately followed by the null terminator ('\0').
-     * - Consequently, printing this string will automatically append a line break.
+     * fgets(buffer, size, stream)
+     * - Reads up to (size - 1) characters safely to prevent buffer overflow.
+     * - Exam Trap: Retains the trailing newline ('\n') before '\0' if space permits.
      */
     fgets(greeting, sizeof(greeting), stdin);
-    
-    // %s expects the starting address of the character array to print the string.
+
     printf("Result: %s", greeting);
 
     return 0;
