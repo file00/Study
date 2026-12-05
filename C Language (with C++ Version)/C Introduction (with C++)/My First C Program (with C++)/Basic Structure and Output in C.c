@@ -1,5 +1,6 @@
-// [Title] Basic Structure and Output in C
-
+/*
+ * Title: Basic Structure and Output in C
+ */
 #include <stdio.h>
 
 int main(void) {
