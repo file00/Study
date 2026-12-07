@@ -2,7 +2,7 @@
  * @file    escape_sequences.c
  * @brief   Demonstrates console output formatting using escape sequences.
  * @details Illustrates line continuity without newline characters and 
- *          cursor alignment using horizontal tabs (\t).
+ *          cursor alignment using horizontal tabs (`\t`).
  * @author  Developer Name
  * @date    2026-12-07
  */
