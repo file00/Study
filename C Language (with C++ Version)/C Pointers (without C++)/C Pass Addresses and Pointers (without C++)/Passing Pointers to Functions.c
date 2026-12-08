@@ -6,7 +6,6 @@ void addOne(int* ptr) {
 }
 
 int main() {
-  
   int* p, i = 10;
   p = &i;
   addOne(p);
