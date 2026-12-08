@@ -4,7 +4,6 @@
 void swap(int *n1, int *n2);
 
 int main() {
-    
     int num1 = 5, num2 = 10;
 
     // address of num1 and num2 is passed
