@@ -1,16 +1,25 @@
-// [Title] Tracking Variable States and Commented-out Code
+/**
+ * @file    variable_tracking.c
+ * @brief   Demonstrates variable state tracking and commented-out code.
+ * @details Shows how single-line comments disable assignments and function calls 
+ *          during sequential execution.
+ */
+
 #include <stdio.h>
 
-int main() {
-    int age = 25; 
+int main(void) {
+    int age = 25;
 
-    // age = 30; // [Trap 1] Commented-out line; completely ignored by the compiler.
-    age = age + 5; // age turns into 30 (25 + 5)
+    /* [Trap 1] Disabled assignment; ignored by the compiler */
+    /* age = 30; */
+    age += 5;  /* age becomes 30 */
 
-    // printf("Age: %d\n", age); // [Trap 2] Suppressed statement; will not execute.
-    age = age * 2; // age turns into 60 (30 * 2)
+    /* [Trap 2] Disabled output statement; will not execute */
+    /* printf("Age: %d\n", age); */
+    age *= 2;  /* age becomes 60 */
 
-    printf("Result: %d", age); // [Output] Final result display
+    /* [Output] Display final result with a newline */
+    printf("Result: %d\n", age);
 
     return 0;
 }
