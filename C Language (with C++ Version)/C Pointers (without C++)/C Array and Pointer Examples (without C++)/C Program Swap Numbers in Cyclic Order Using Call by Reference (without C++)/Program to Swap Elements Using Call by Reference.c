@@ -5,7 +5,6 @@
 void cyclicSwap(int *a, int *b, int *c);
 
 int main() {
- 
     int a, b, c;
 
     printf("Enter a, b and c respectively: ");
