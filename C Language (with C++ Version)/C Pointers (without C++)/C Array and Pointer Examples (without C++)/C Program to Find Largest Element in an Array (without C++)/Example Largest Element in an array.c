@@ -3,7 +3,6 @@
 #include <stdio.h>
 
 int main() {
-  
   int n;
   double arr[100];
   
