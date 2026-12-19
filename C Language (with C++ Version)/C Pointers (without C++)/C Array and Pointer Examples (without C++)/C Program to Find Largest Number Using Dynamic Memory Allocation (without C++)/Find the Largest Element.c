@@ -4,7 +4,6 @@
 #include <stdlib.h>
 
 int main() {
-
   int n;
   double *data;
   
