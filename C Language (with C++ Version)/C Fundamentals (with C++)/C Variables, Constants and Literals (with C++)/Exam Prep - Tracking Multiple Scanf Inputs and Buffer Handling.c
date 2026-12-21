@@ -1,33 +1,37 @@
-// [Title] Exam Prep - Tracking Multiple Scanf Inputs and Buffer Handling
+/**
+ * @file    multiple_scanf_buffer.c
+ * @brief   Demonstrates sequential scanf inputs with whitespace buffer handling.
+ * @details Reads an integer and a character safely, applies ASCII offset
+ *          arithmetic, and outputs the updated values.
+ */
+
+#ifdef _MSC_VER
 #define _CRT_SECURE_NO_WARNINGS
+#endif
+
 #include <stdio.h>
 
-int main() {
-    
-    int age;
-    char ch;
+int main(void) {
+    int age = 0;
+    char ch = '\0';
 
-    // [Step 1] Read integer input
-    // (Assume the user inputs: 25)
-    scanf("%d", &age);
+    /* [Step 1] Read integer input and validate return count */
+    if (scanf("%d", &age) != 1) {
+        return 1;
+    }
 
-    // [Step 2] Read character input with leading space to clear buffer
-    // (Assume the user inputs: 'a')
-    scanf(" %c", &ch);   
+    /* [Step 2] Leading space skips leftover whitespace/newlines in stdin */
+    if (scanf(" %c", &ch) != 1) {
+        return 1;
+    }
 
-    // [Step 3] Dynamic update using character conversion
-    // 'a' (97) + 5 = 102, which is 'f'
-    ch = ch + 5; 
-    age = age + 10; // 25 + 10 = 35
+    /* [Step 3] Advance character by 5 ('a' -> 'f') and add 10 to age */
+    ch = (char)(ch + 5);
+    age += 10;
 
-    /* 
-     * [Trap 1] Multi-line comment bypassing a misleading input rewrite
-     * scanf(" %c", &ch);
-     */
-
-    // [Step 4] Final sequence output
+    /* [Step 4] Output final character and integer values */
     printf("%c\n", ch);
-    printf("%d", age);
+    printf("%d\n", age);
 
     return 0;
 }
