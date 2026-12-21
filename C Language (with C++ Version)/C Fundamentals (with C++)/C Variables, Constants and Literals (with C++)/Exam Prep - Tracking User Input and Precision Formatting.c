@@ -1,30 +1,32 @@
-// [Title] Exam Prep - Tracking User Input and Precision Formatting
+/**
+ * @file    float_input_precision.c
+ * @brief   Demonstrates double input reading and precision output formatting.
+ * @details Validates floating-point input, performs explicit type conversion
+ *          with a character literal, and prints the rounded result.
+ */
+
+#ifdef _MSC_VER
 #define _CRT_SECURE_NO_WARNINGS
+#endif
+
 #include <stdio.h>
 
-int main() {
-    
-    double input_val;
-    char code = 'B'; // ASCII value of 'B' is 66
-    double result;
+int main(void) {
+    double input_val = 0.0;
+    const char code = 'B';
+    double result = 0.0;
 
-    // [Step 1] Read a double precision floating-point number from user
-    // (Assume the user inputs: 3.14159)
-    scanf("%lf", &input_val); 
+    /* [Step 1] Read a double-precision float and validate input count */
+    if (scanf("%lf", &input_val) != 1) {
+        return 1;
+    }
 
-    /* 
-     * [Trap 1] Multi-line comment bypassing a misleading adjustment
-     * input_val = input_val + 10.0;
-     */
+    /* [Step 2] Add ASCII value of 'B' (66) to input: 3.14159 + 66 = 69.14159 */
+    result = input_val + (double)code;
 
-    // [Step 2] Mixed arithmetic with double and char (ASCII arithmetic)
-    // 3.14159 + 66 = 69.14159
-    result = input_val + code; 
-
-    // [Step 3] Output with specific precision constraints
-    // Resulting value 69.14159 will be rounded to 3 decimal places
+    /* [Step 3] Output character and double rounded to 3 decimal places */
     printf("Code: %c\n", code);
-    printf("Result: %.3f", result);
+    printf("Result: %.3f\n", result);
 
     return 0;
 }
