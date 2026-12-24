@@ -4,7 +4,6 @@
 #include <stdlib.h>
 
 int main() {
-  
   int *ptr, i , n1, n2;
   
   printf("Enter size: ");
