@@ -5,7 +5,6 @@
 #include <stdlib.h>
 
 int main() {
-  
   int n, i, *ptr, sum = 0;
   
   printf("Enter number of elements: ");
