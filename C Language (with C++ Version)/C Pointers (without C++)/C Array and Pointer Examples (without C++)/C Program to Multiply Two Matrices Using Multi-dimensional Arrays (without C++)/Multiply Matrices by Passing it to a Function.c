@@ -4,7 +4,6 @@
 
 // function to get matrix elements entered by the user
 void getMatrixElements(int matrix[][10], int row, int column) {
-
    printf("\nEnter elements: \n");
 
    for (int i = 0; i < row; ++i) {
@@ -40,7 +39,6 @@ void multiplyMatrices(int first[][10],
 
 // function to display the matrix
 void display(int result[][10], int row, int column) {
-
    printf("\nOutput Matrix:\n");
    for (int i = 0; i < row; ++i) {
       for (int j = 0; j < column; ++j) {
