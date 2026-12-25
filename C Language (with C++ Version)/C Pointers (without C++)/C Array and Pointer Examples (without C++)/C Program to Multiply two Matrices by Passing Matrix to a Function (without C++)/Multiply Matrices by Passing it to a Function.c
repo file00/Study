@@ -38,7 +38,6 @@ int main() {
 }
 
 void enterData(int firstMatrix[][10], int secondMatrix[][10], int rowFirst, int columnFirst, int rowSecond, int columnSecond) {
-	
 	int i, j;
 	
 	printf("\nEnter elements of matrix 1:\n");
@@ -64,7 +63,6 @@ void enterData(int firstMatrix[][10], int secondMatrix[][10], int rowFirst, int 
 }
 
 void multiplyMatrices(int firstMatrix[][10], int secondMatrix[][10], int mult[][10], int rowFirst, int columnFirst, int rowSecond, int columnSecond) {
-	
 	int i, j, k;
 
 	// Initializing elements of matrix mult to 0.
@@ -90,7 +88,6 @@ void multiplyMatrices(int firstMatrix[][10], int secondMatrix[][10], int mult[][
 }
 
 void display(int mult[][10], int rowFirst, int columnSecond) {
-	
 	int i, j;
 	
 	printf("\nOutput Matrix:\n");
