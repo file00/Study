@@ -3,7 +3,6 @@
 #include <stdio.h>
 int main() {
    char line[150];
-   
    printf("Enter a string: ");
    fgets(line, sizeof(line), stdin); // take input
 
